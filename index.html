@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CrashBuild — four-bar crash build desk</title>
+  <meta name="description" content="Four live kit bars that build and crash into the next section. Then the handoff lands." />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+<main>
+  <p class="eyebrow">WorkinWithAI · live chairs</p>
+  <h1>CrashBuild</h1>
+  <p class="lead">Four-bar crash-build fill desk. Sections dump into each other. Session players write four live kit bars of building intensity — snare rolls, open hats, densifying kicks — then a crash hands off to the next section. Live FluidR3 piano, upright, nylon, kit, trumpet, violin. Not a tag. Not a climb. Not a quiet gap.</p>
+  <p class="status" id="status">Tap to start audio…</p>
+  <div class="controls">
+    <label>BPM <input type="number" id="bpm" min="60" max="180" value="98" /></label>
+    <label>Key <select id="key"><option>A minor</option><option>C major</option><option>E major</option><option>D minor</option><option>G major</option></select></label>
+    <label>Bars <input type="number" id="bars" min="4" max="16" value="12" /></label>
+  </div>
+  <p class="eyebrow">Groove</p>
+  <div class="row" id="grooves"></div>
+  <p class="eyebrow">Build</p>
+  <div class="row" id="recipes"></div>
+  <p class="eyebrow">Form · section 1–8 · build 9–12</p>
+  <div class="bars" id="bars-ui"></div>
+  <h2>Punch list</h2>
+  <pre id="punch"></pre>
+  <div class="exports">
+    <button id="exportWav">Export WAV (loop-ready)</button>
+    <button id="exportWavTail">Export WAV (with tail)</button>
+    <button id="exportMid">Export MIDI</button>
+  </div>
+</main>
+<div class="dock">
+  <button id="playA">A · Section loop</button>
+  <button id="playB">B · Full form</button>
+  <button id="play8">8 · Build only</button>
+  <button class="ghost" id="stop">Stop</button>
+  <button class="ghost" id="copy">Copy punch</button>
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
